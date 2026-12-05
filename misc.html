@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poké Lab | ROM Patcher &amp; Save Editor</title>
+<meta name="description" content="Add cheats to supported Pokémon ROM hacks and edit saves in your browser. Free and unofficial.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Poké Lab | ROM Patcher &amp; Save Editor">
+<meta property="og:description" content="Add cheats to supported Pokémon ROM hacks and edit saves in your browser. Free and unofficial.">
+<meta property="og:url" content="https://docxed.github.io/gba_pocket_lab/">
+<meta property="og:image" content="https://docxed.github.io/gba_pocket_lab/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://docxed.github.io/gba_pocket_lab/og-preview.jpg">
+</head>
+<body style="font:16px system-ui;margin:40px auto;max-width:32em;padding:0 16px">
+<h1>Poké Lab has moved</h1>
+<p>Poké Lab ย้ายเว็บแล้ว กำลังพาคุณไปที่อยู่ใหม่</p>
+<p><a id="go" href="https://poke-lab-tools.pages.dev/">poke-lab-tools.pages.dev</a></p>
+<script>
+  // Keep the page, query string and hash so old and shared links still work.
+  var path = location.pathname.replace(/^\/gba_pocket_lab/, '') || '/';
+  if (!/^\/(index\.html|builds\.html|misc\.html)?$/.test(path) || path === '/index.html') path = '/';
+  var target = 'https://poke-lab-tools.pages.dev' + path + location.search + location.hash;
+  document.getElementById('go').href = target;
+  setTimeout(function () { location.replace(target); }, 1500);
+</script>
+</body>
+</html>
